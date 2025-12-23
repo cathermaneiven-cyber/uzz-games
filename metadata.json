@@ -1,0 +1,7 @@
+{
+  "name": "Artemis AI - Intelligent Sketchbook",
+  "description": "A professional-grade digital art studio featuring multi-layer support, persistent saving, and AI-powered artistic critique and inspiration using Gemini.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
